@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#b9f3ef">
+  <meta name="description" content="Miku's Cozy Grove — a cozy Eaglercraft survival SMP. Build, explore, and grow with our community.">
+  <title>Miku's Cozy Grove 🌸</title>
+  <style>
+    :root {
+      --teal: #35bfc0;
+      --deep: #176b78;
+      --lavender: #bca9ed;
+      --pink: #ffd5e5;
+      --cream: #fffdf8;
+      --ink: #244b55;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0; color: var(--ink); font-family: system-ui, -apple-system, Segoe UI, sans-serif;
+      background: linear-gradient(180deg, #e4fffb 0%, #f8f2ff 52%, #fff8fb 100%);
+    }
+    a { color: var(--deep); }
+    .wrap { width: min(1050px, calc(100% - 32px)); margin: auto; }
+    header {
+      padding: 18px 0; display: flex; align-items: center; justify-content: space-between;
+      gap: 16px; flex-wrap: wrap;
+    }
+    .brand { font-weight: 850; color: var(--deep); letter-spacing: .2px; }
+    nav { display: flex; gap: 16px; flex-wrap: wrap; }
+    nav a { text-decoration: none; font-weight: 650; font-size: .95rem; }
+    .hero {
+      margin: 18px auto 30px; padding: clamp(34px, 7vw, 76px) 24px; text-align: center;
+      border: 1px solid #b8e9e5; border-radius: 30px; overflow: hidden;
+      background:
+        radial-gradient(circle at 15% 20%, #ffffffb8 0 5px, transparent 6px),
+        radial-gradient(circle at 80% 30%, #ffffffb8 0 4px, transparent 5px),
+        linear-gradient(135deg, #b5f3ec, #d9d0ff 58%, #ffe0eb);
+      box-shadow: 0 14px 40px #4d9f9a20;
+    }
+    .flower { font-size: 2rem; animation: float 3s ease-in-out infinite; display: inline-block; }
+    @keyframes float { 50% { transform: translateY(-7px) rotate(5deg); } }
+    h1 { margin: 10px 0; font-size: clamp(2.2rem, 7vw, 4.5rem); line-height: 1.04; color: #167c86; }
+    .hero p { max-width: 620px; margin: 14px auto 24px; font-size: clamp(1rem, 2.5vw, 1.2rem); }
+    .btn {
+      display: inline-block; border: 0; border-radius: 999px; padding: 13px 21px; margin: 5px;
+      font-weight: 800; text-decoration: none; cursor: pointer; background: var(--deep); color: white;
+      box-shadow: 0 5px 0 #0e4e5a; font-size: 1rem;
+    }
+    .btn.secondary { background: #fff; color: var(--deep); border: 1px solid #a8dedb; box-shadow: none; }
+    section { padding: 24px 0; }
+    h2 { color: var(--deep); font-size: clamp(1.55rem, 4vw, 2.1rem); margin: 0 0 14px; }
+    .center { text-align: center; }
+    .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 14px; }
+    .card {
+      background: #ffffffd9; border: 1px solid #d5eeeb; border-radius: 20px; padding: 20px;
+      box-shadow: 0 7px 22px #397b7610;
+    }
+    .card .emoji { font-size: 1.8rem; }
+    .card h3 { margin: 8px 0 5px; color: #287e88; }
+    .joinbox { background: #ffffffdf; border: 2px dashed #82d5cf; border-radius: 22px; padding: 22px; }
+    code {
+      display: block; overflow-wrap: anywhere; padding: 14px; border-radius: 12px;
+      background: #eafaf8; color: #155d68; font-size: clamp(.9rem, 2.5vw, 1.08rem);
+      margin: 12px 0;
+    }
+    .note { color: #55737a; font-size: .92rem; }
+    footer { text-align: center; padding: 30px 10px 42px; color: #66848a; }
+    @media (max-width: 560px) { header { justify-content: center; } nav { justify-content: center; } }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">🌸 Miku's Cozy Grove</div>
+      <nav aria-label="Main navigation">
+        <a href="#features">Features</a>
+        <a href="#join">Join</a>
+        <a href="#rules">Community</a>
+        <a href="#listings">Listings</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <span class="flower" aria-hidden="true">🌸</span>
+        <h1>Miku's Cozy Grove</h1>
+        <p>A cozy little Eaglercraft survival community. Build, explore, make friends, and help our grove grow!</p>
+        <a class="btn" href="#join">🌿 Join the Grove</a>
+        <a class="btn secondary" href="#features">Explore features</a>
+      </section>
+
+      <section id="features">
+        <div class="center">
+          <h2>✨ A little something for everyone</h2>
+          <p>Settle in, make a home, and enjoy survival with a few extra community features.</p>
+        </div>
+        <div class="cards">
+          <article class="card"><div class="emoji">🏡</div><h3>Survival SMP</h3><p>Explore the world and build your own home or base.</p></article>
+          <article class="card"><div class="emoji">🎀</div><h3>Ranks & titles</h3><p>Discover custom ranks, permissions, and player titles.</p></article>
+          <article class="card"><div class="emoji">🛒</div><h3>Economy & shops</h3><p>Use the server economy and browse shop features.</p></article>
+          <article class="card"><div class="emoji">🎁</div><h3>Crates & rewards</h3><p>Check out the server's crate and reward features.</p></article>
+        </div>
+      </section>
+
+      <section id="join">
+        <div class="center">
+          <h2>💙 Ready to visit?</h2>
+          <p>Open Eaglercraft 1.8.8, choose Multiplayer, and add the server address below.</p>
+        </div>
+        <div class="joinbox center">
+          <strong>Server address (WSS)</strong>
+          <code id="serverAddress">wss://Mikus-Cozy-Grove.eagler.host</code>
+          <button class="btn" type="button" id="copyButton">Copy server address</button>
+          <p class="note" id="copyStatus" aria-live="polite">If the copy button doesn't work, select and copy the address above.</p>
+        </div>
+      </section>
+
+      <section id="rules">
+        <div class="center">
+          <h2>🌷 Keep the grove cozy</h2>
+        </div>
+        <div class="cards">
+          <article class="card"><div class="emoji">🤝</div><h3>Be respectful</h3><p>Treat other players kindly and help keep chat welcoming.</p></article>
+          <article class="card"><div class="emoji">🌱</div><h3>Play fairly</h3><p>Don't grief, steal, or deliberately ruin another player's experience.</p></article>
+          <article class="card"><div class="emoji">🛡️</div><h3>Keep it safe</h3><p>Don't share private information. Ask staff if you're unsure about a rule.</p></article>
+        </div>
+      </section>
+
+      <section id="listings" class="center">
+        <h2>🌐 Find us in server directories</h2>
+        <p>You can also visit our public listings:</p>
+        <a class="btn secondary" href="https://topeaglerservers.com/server/74c7f08d/Mikus-Cozy-Grove" target="_blank" rel="noopener noreferrer">TopEaglerServers</a>
+        <a class="btn secondary" href="https://eaglercraftservers.com/server/mikus-cozy-grove" target="_blank" rel="noopener noreferrer">EaglercraftServers</a>
+      </section>
+    </main>
+
+    <footer>Made with 💙 for Miku's Cozy Grove · See you in the grove! 🌸</footer>
+  </div>
+  <script>
+    const copyButton = document.getElementById('copyButton');
+    const address = document.getElementById('serverAddress').textContent;
+    const status = document.getElementById('copyStatus');
+    copyButton.addEventListener('click', async () => {
+      try {
+        await navigator.clipboard.writeText(address);
+        status.textContent = 'Copied! Paste the address into Eaglercraft Multiplayer.';
+      } catch {
+        status.textContent = 'Copy unavailable here — select the address above and copy it manually.';
+      }
+    });
+  </script>
+</body>
+</html>
